@@ -1,0 +1,24 @@
+.loginBox {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: 100px auto;
+    text-align: center;
+}
+.title { 
+    color: #0d1a2b; 
+    margin-bottom: 30px; 
+}
+.loginForm { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 20px; 
+}
+.input { 
+    padding: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+    font-size: 1rem; 
+}

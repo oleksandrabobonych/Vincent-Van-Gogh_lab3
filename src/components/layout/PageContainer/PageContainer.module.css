@@ -1,0 +1,15 @@
+.pageBackground {
+    background-color: #0d1a2b; 
+    
+    background-image: url('../../../assets/images/starry_night_pattern.jpg'); 
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    min-height: 100vh;
+    padding: 40px 0;
+}
+.contentWrapper {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}

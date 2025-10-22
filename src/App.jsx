@@ -1,35 +1,26 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import React from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import HomePage from "./pages/Home/HomePage";
+import TimelinePage from "./pages/Timeline/TimelinePage";
+import GalleryPage from "./pages/Gallery/GalleryPage";
+import LoginPage from "./pages/Auth/LoginPage";
+import DetailsPage from "./pages/Details/DetailsPage";
+import QuizPage from "./pages/Quiz/QuizPage";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    <Router>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/login" element={<LoginPage />} />
+        <Route path="/timeline" element={<TimelinePage />} />
+        <Route path="/gallery" element={<GalleryPage />} />
+        <Route path="/details" element={<DetailsPage />} />
+        <Route path="/details" element={<DetailsPage />} />
+        <Route path="/quiz" element={<QuizPage />} />
+      </Routes>
+    </Router>
+  );
 }
 
-export default App
+export default App;

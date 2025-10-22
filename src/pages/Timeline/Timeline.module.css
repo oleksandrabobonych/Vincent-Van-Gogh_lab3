@@ -1,0 +1,8 @@
+.title { text-align: center; color: #ffc300; margin-bottom: 80px; font-size: 2rem; }
+.timelineContainer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    position: relative;
+    width: 90vw;
+}
