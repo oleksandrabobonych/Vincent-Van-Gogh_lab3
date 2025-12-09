@@ -1,8 +1,28 @@
-.title { text-align: center; color: #ffc300; margin-bottom: 80px; font-size: 2rem; }
+.backLink {
+  display: block;
+  max-width: 90vw; 
+  margin: 50px auto 0; 
+  text-align: left;
+  color: #ffc300;
+  font-size: 1.1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.title { 
+    text-align: center; 
+    color: #ffc300; 
+    margin: 20px 0 80px; 
+    font-size: 2rem; 
+}
 .timelineContainer {
     display: flex;
     justify-content: center;
     align-items: flex-start; 
     position: relative;
     width: 90vw;
+  
 }

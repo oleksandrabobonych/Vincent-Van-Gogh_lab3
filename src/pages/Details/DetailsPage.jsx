@@ -2,6 +2,7 @@ import React from 'react';
 import styles from './Details.module.css';
 import PageContainer from '../../components/layout/PageContainer/PageContainer';
 import RedVineyard from '../../assets/images/red_vineyard.jpg'; 
+import { Link } from 'react-router-dom'; 
 
 const paintingDetails = { 
     title: "Червоні виноградники в Арлі",
@@ -14,6 +15,9 @@ const paintingDetails = {
 const DetailsPage = () => {
     return (
         <PageContainer>
+            {}
+            <Link to="/" className={styles.backLink}>&#8592; На Головну</Link>
+
             <div className={styles.detailsContainer}>
                 <div className={styles.imageSection}>
                     <img src={paintingDetails.imageSrc} alt={paintingDetails.title} className={styles.paintingImage} />

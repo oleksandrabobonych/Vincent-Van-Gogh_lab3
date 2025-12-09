@@ -6,7 +6,7 @@ const TimelineItem = ({ year, description, isLast = false }) => {
     <div className={styles.itemContainer}>
       <div className={styles.year}>{year}</div>
       <div className={styles.dot}></div> 
-      {/* Лінія з'єднує всі елементи, крім останнього */}
+      {}
       {!isLast && <div className={styles.connectorLine}></div>}
       <p className={styles.description}>{description}</p>
     </div>

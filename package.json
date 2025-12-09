@@ -10,20 +10,25 @@
     "prepare": "husky install"
   },
   "dependencies": {
+    "firebase": "^12.6.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^7.9.4"
   },
   "devDependencies": {
+    "@cypress/code-coverage": "^3.14.7",
     "@vitejs/plugin-react": "^5.0.4",
-    "cypress": "^15.4.0",
+    "cypress": "^15.7.1",
     "eslint": "^9.11.1",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-jsx-a11y": "^6.9.0",
     "eslint-plugin-react": "^7.35.0",
     "eslint-plugin-react-hooks": "^5.1.0",
     "husky": "^9.0.0",
+    "json-server": "^1.0.0-beta.3",
+    "nyc": "^17.1.0",
     "prettier": "^3.3.3",
-    "vite": "^7.1.9"
+    "vite": "^7.1.9",
+    "vite-plugin-istanbul": "^7.2.1"
   }
 }

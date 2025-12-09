@@ -3,6 +3,7 @@ import styles from './Home.module.css';
 import Button from '../../components/ui/Button/Button';
 import PageContainer from '../../components/layout/PageContainer/PageContainer';
 import Portrait from '../../assets/images/van_gogh_portrait.jpg'; 
+import { Link } from 'react-router-dom';
 
 
 const HomePage = () => {
@@ -16,20 +17,19 @@ const HomePage = () => {
       </header>
 
       <nav className={styles.mainNav}>
-        <a href="/Login" className={styles.navLink}>Логін</a>
-        <a href="/details" className={styles.navLink}>Деталі</a>
-        <a href="/timeline" className={styles.navLink}>Таймлайн</a>
-        <a href="/quiz" className={styles.navLink}>Опитування</a>
+        <Link to="/Login" className={styles.navLink}>Логін</Link>
+        <Link to="/details" className={styles.navLink}>Деталі</Link>
+        <Link to="/timeline" className={styles.navLink}>Таймлайн</Link>
+        <Link to="/quiz" className={styles.navLink}>Опитування</Link>
       </nav>
 
       <h2 className={styles.sectionTitle}>Найвідоміші картини</h2>
       
       <section className={styles.paintingsGrid}>
-        {} 
       </section>
 
       <div className={styles.viewAllWrapper}>
-        <Button onClick={() => window.location.href='/gallery'}>Дивитися всі</Button>
+        <Link to="/gallery"><Button>Дивитися всі</Button></Link>
       </div>
     </PageContainer>
 

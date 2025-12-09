@@ -6,10 +6,25 @@
     background-color: rgba(255, 255, 255, 0.1);
     border: 3px solid #ffc300;
     border-radius: 10px;
-    margin: 50px auto;
+    margin: 0 auto;     
 }
 .imageSection { flex-basis: 50%; padding: 10px; background-color: #fff; border: 3px solid #ffc300; }
 .paintingImage { width: 100%; height: auto; display: block; }
 .textSection { flex-basis: 50%; text-align: left; }
 .title { font-size: 2.5rem; color: #ffc300; margin-top: 0; }
 .description { font-size: 1.1rem; line-height: 1.6; }
+
+
+.backLink {
+  display: block;
+  max-width: 1000px;
+  margin: 50px auto 20px; 
+  text-align: left;
+  color: #ffc300;
+  font-size: 1.1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+.backLink:hover {
+  text-decoration: underline;
+}

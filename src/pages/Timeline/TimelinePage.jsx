@@ -1,33 +1,68 @@
+
 import React from 'react';
 import styles from './Timeline.module.css';
 import PageContainer from '../../components/layout/PageContainer/PageContainer';
 import TimelineItem from '../../components/layout/PageContainer/TimelineItem/TimelineItem'; 
-
-const timelineData = [
-    { year: '1853', description: 'народився у Гроот-Зюндерт (Нідерланди).' },
-    { year: '1869-1876', description: 'працював у художній фірмі, жив у Лондоні й Парижі.' },
-    { year: '1876-1880', description: 'намагався стати священником, працював місіонером у шахтарському регіоні.' },
-    { year: '1886-1888', description: 'почав малювати, створив «Їдців картоплі».' },
-    { year: '1888-1889', description: 'жив у Парижі, познайомився з імпресіоністами, написав «Зоряну ніч».' },
-    { year: '1889-1890', description: 'психіатрична лікарня в Сен-Ремі, експерименти з кольором.' },
-    { year: '1890', description: 'останні місяці в Овер-сюр-Уаз, створив понад 70 картин; помер у віці 37 років.' }
-];
+import { Link } from 'react-router-dom';
+import { useFetch } from '../../hooks/useFetch.js';
 
 const TimelinePage = () => {
+    const { data: timelineData, loading, error } = useFetch('timeline');
+
+    if (loading) {
+        return (
+            <PageContainer>
+                <Link to="/" className={styles.backLink}>&#8592; На Головну</Link>
+                <h1 className={styles.title}>Хронологія життя Вінсента Ван Гога</h1>
+                <p style={{ color: 'white', textAlign: 'center', fontSize: '1.5rem' }}>Завантаження...</p>
+            </PageContainer>
+        );
+    }
+
+    if (error) {
+        return (
+            <PageContainer>
+                <Link to="/" className={styles.backLink}>&#8592; На Головну</Link>
+                <h1 className={styles.title}>Хронологія життя Вінсента Ван Гога</h1>
+                <p style={{ color: 'red', textAlign: 'center', fontSize: '1.5rem' }}>
+                    Помилка завантаження даних: {error.message}
+                </p>
+            </PageContainer>
+        );
+    }
+
+  
+    const sortedData = timelineData 
+        ? [...timelineData].sort((a, b) => {
+            const yearA = parseInt(String(a.year).substring(0, 4));
+            const yearB = parseInt(String(b.year).substring(0, 4));
+            return yearA - yearB;
+        })
+        : [];
+
     return (
         <PageContainer>
+            <Link to="/" className={styles.backLink}>&#8592; На Головну</Link>
+
             <h1 className={styles.title}>Хронологія життя Вінсента Ван Гога</h1>
+            
             <div className={styles.timelineContainer}>
-                {timelineData.map((item, index) => (
-                    <TimelineItem 
-                        key={index} 
-                        year={item.year} 
-                        description={item.description} 
-                        isLast={index === timelineData.length - 1} 
-                    />
-                ))}
+               
+                {sortedData.length > 0 ? (
+                    sortedData.map((item, index) => (
+                        <TimelineItem 
+                            key={item.id}
+                            year={item.year}
+                            description={item.description}
+                            isLast={index === sortedData.length - 1}
+                        />
+                    ))
+                ) : (
+                    <p style={{textAlign: 'center', color: 'white'}}>Даних немає</p>
+                )}
             </div>
         </PageContainer>
     );
 };
+
 export default TimelinePage;

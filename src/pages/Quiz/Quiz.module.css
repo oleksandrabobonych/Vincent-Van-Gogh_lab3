@@ -7,11 +7,94 @@
     max-width: 700px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
     text-align: left;
-    margin: 100px auto; 
+    margin: 0 auto;
 }
-.questionCounter { text-align: right; font-weight: bold; color: #004d80; margin-bottom: 20px; }
-.introText { font-size: 1.5rem; margin-bottom: 30px; color: #0d1a2b; }
-.questionText { font-size: 1.2rem; margin-bottom: 20px; font-weight: 500; }
-.options { display: flex; flex-direction: column; gap: 10px; }
-.optionLabel { cursor: pointer; padding: 5px 0; }
-.buttonGroup { display: flex; justify-content: flex-end; gap: 15px; margin-top: 40px; }
+.questionCounter { 
+    text-align: right; 
+    font-weight: bold; 
+    color: #004d80; 
+    margin-bottom: 20px; 
+}
+.introText { 
+    font-size: 1.5rem; 
+    margin-bottom: 30px; 
+    color: #0d1a2b; 
+} 
+.questionText { 
+    font-size: 1.5rem; 
+    margin-bottom: 30px; 
+    color: #0d1a2b; 
+}
+.options { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px; 
+} 
+
+.optionLabel { 
+    cursor: pointer; 
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: background-color 0.3s, border-color 0.3s;
+    display: block; 
+}
+
+.optionLabel:hover {
+    background-color: #f4f4f4;
+}
+
+.radioInput { 
+    margin-right: 10px; 
+} 
+
+.buttonGroup { 
+    display: flex; 
+    justify-content: flex-end; 
+    gap: 15px; 
+    margin-top: 40px; 
+    height: 40px; 
+}
+
+.backLink {
+  display: block;
+  max-width: 700px; 
+  margin: 100px auto 20px; 
+  text-align: left;
+  color: #ffc300; 
+  font-size: 1.1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+.backLink:hover {
+  text-decoration: underline;
+}
+
+
+.correctOption {
+    background-color: #d4edda; 
+    border-color: #155724; 
+    color: #155724;
+}
+
+.incorrectOption {
+    background-color: #f8d7da; 
+    border-color: #721c24;
+    color: #721c24;
+}
+
+
+.scoreSection {
+    text-align: center;
+    padding: 20px;
+}
+.scoreTitle {
+    color: #0d1a2b;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+.scoreText {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    color: #333;
+}
