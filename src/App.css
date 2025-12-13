@@ -40,3 +40,31 @@
 .read-the-docs {
   color: #888;
 }
+
+@media (max-width: 768px) {
+  
+  
+  .container, .gallery-grid, .cardWrapper {
+    width: 100% !important;
+    flex-direction: column !important; 
+    grid-template-columns: 1fr !important; 
+    padding: 10px !important;
+  }
+
+
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+
+  h1 { font-size: 24px !important; }
+  h2 { font-size: 20px !important; }
+  p { font-size: 16px !important; }
+  
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

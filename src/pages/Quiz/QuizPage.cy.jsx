@@ -10,10 +10,8 @@ describe('<QuizPage />', () => {
       </MemoryRouter>
     )
 
-    // Перевіряємо посилання назад
     cy.contains('На Головну').should('exist')
 
-    // Перевіряємо текст завантаження
     cy.contains('Завантаження тесту...').should('be.visible')
   })
 })
